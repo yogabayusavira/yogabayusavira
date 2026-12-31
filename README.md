@@ -5,37 +5,25 @@
   <a href="https://www.linkedin.com/in/yogabayusavira/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-linkedin.svg"><img src="assets/button-linkedin-light.svg" height="40" alt="LinkedIn"></picture></a>
 </p>
 
-## What I do
+### What I do
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/capabilities-security.svg"><img src="assets/capabilities-security-light.svg" width="100%" alt="UI/UX and web design, cybersecurity, outreach and growth, and AI automation"></picture>
 
-## Recent projects
+### Recent projects
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/onmarscollective/opendialer"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-open-dialer.svg"><img src="assets/project-open-dialer-light.svg" width="100%" alt="Open Dialer"></picture></a>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/onmarscollective/sunspot-scraper"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-sunspot.svg"><img src="assets/project-sunspot-light.svg" width="100%" alt="Sunspot Scraper"></picture></a>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <a href="https://github.com/onmarscollective/opendialer"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-open-dialer.svg"><img src="assets/project-open-dialer-light.svg" width="49%" alt="Open Dialer"></picture></a>
+  <a href="https://github.com/onmarscollective/sunspot-scraper"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-sunspot.svg"><img src="assets/project-sunspot-light.svg" width="49%" alt="Sunspot Scraper"></picture></a>
+</p>
 
-## My organizations
+### My organizations
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://guramo.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-guramo-signals.svg"><img src="assets/project-guramo-signals-light.svg" width="100%" alt="Guramo Systems: buying signals and qualified B2B introductions"></picture></a>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/onmarscollective"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-on-mars.svg"><img src="assets/project-on-mars-light.svg" width="100%" alt="On Mars Collective"></picture></a>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <a href="https://guramo.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-guramo-signals.svg"><img src="assets/project-guramo-signals-light.svg" width="49%" alt="Guramo Systems: buying signals and qualified B2B introductions"></picture></a>
+  <a href="https://github.com/onmarscollective"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-on-mars.svg"><img src="assets/project-on-mars-light.svg" width="49%" alt="On Mars Collective"></picture></a>
+</p>
 
-## Stack
+### Stack
 
 <p align="center">
   <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/typescript/ededed"><img src="https://cdn.simpleicons.org/typescript/171717" height="28" alt="TypeScript"></picture>&nbsp;&nbsp;&nbsp;&nbsp;
