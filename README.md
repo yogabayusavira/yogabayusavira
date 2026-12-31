@@ -43,9 +43,9 @@
   <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/python/ededed"><img src="https://cdn.simpleicons.org/python/171717" height="28" alt="Python"></picture>&nbsp;&nbsp;&nbsp;&nbsp;
   <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/rust/ededed"><img src="https://cdn.simpleicons.org/rust/171717" height="28" alt="Rust"></picture>&nbsp;&nbsp;&nbsp;&nbsp;
   <a href="https://blood-lang.org/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/blood-mark.svg"><img src="assets/blood-mark-light.svg" height="28" alt="Blood"></picture></a>&nbsp;&nbsp;&nbsp;&nbsp;
-<br><br>
   <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/react/ededed"><img src="https://cdn.simpleicons.org/react/171717" height="28" alt="React"></picture>&nbsp;&nbsp;&nbsp;&nbsp;
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/vite/ededed"><img src="https://cdn.simpleicons.org/vite/171717" height="28" alt="Vite"></picture>&nbsp;&nbsp;&nbsp;&nbsp;
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/vite/ededed"><img src="https://cdn.simpleicons.org/vite/171717" height="28" alt="Vite"></picture>
+  <br><br>
   <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/tailwindcss/ededed"><img src="https://cdn.simpleicons.org/tailwindcss/171717" height="28" alt="Tailwind CSS"></picture>&nbsp;&nbsp;&nbsp;&nbsp;
   <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/nodedotjs/ededed"><img src="https://cdn.simpleicons.org/nodedotjs/171717" height="28" alt="Node.js"></picture>&nbsp;&nbsp;&nbsp;&nbsp;
   <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/postgresql/ededed"><img src="https://cdn.simpleicons.org/postgresql/171717" height="28" alt="PostgreSQL"></picture>&nbsp;&nbsp;&nbsp;&nbsp;
