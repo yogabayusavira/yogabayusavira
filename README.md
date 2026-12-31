@@ -1,10 +1,13 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero.svg"><img src="assets/hero-light.svg" width="100%" alt="Bayu Savira, growth operator, UI/UX designer and builder"></picture>
 
-Hi, I'm Bayu, a **growth operator and UI/UX designer**. I also work as a fractional COO for mid-market B2B companies.
+<p align="center">
+  <a href="mailto:bayu@guramo.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-contact.svg"><img src="assets/button-contact-light.svg" height="40" alt="Get in touch"></picture></a>&nbsp;
+  <a href="https://www.linkedin.com/in/yogabayusavira/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-linkedin.svg"><img src="assets/button-linkedin-light.svg" height="40" alt="LinkedIn"></picture></a>
+</p>
 
-I started building websites for local businesses in 2019. Once the leads came in, I wanted to know who followed up and how. Today I design and build the tools sales teams use between that first inquiry and the next call.
+## What I do
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/capabilities.svg"><img src="assets/capabilities-light.svg" width="100%" alt="UI/UX and web design, sales and operations software, outreach, and AI automation"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/capabilities.svg"><img src="assets/capabilities-light.svg" width="100%" alt="UI/UX and web design, cybersecurity, outreach and growth, and AI automation"></picture>
 
 ## Products and projects at On Mars Collective
 
@@ -18,13 +21,6 @@ I started building websites for local businesses in 2019. Once the leads came in
       <a href="https://github.com/onmarscollective/sunspot-scraper"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-sunspot.svg"><img src="assets/project-sunspot-light.svg" width="100%" alt="Sunspot Scraper"></picture></a>
       <p>Find businesses on Google Maps by category and U.S. location, filter the results, and export a CSV.</p>
     </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/onmarscollective/3A"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-3a.svg"><img src="assets/project-3a-light.svg" width="100%" alt="Anti-Appropriation Arrangements (3A)"></picture></a>
-      <p>A repository notice stating that the project does not authorize providers to use entrusted information for competitive gain.</p>
-    </td>
-    <td width="50%"></td>
   </tr>
 </table>
 
@@ -43,4 +39,28 @@ I started building websites for local businesses in 2019. Once the leads came in
   </tr>
 </table>
 
-<a href="mailto:bayu@guramo.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-contact.svg"><img src="assets/button-contact-light.svg" alt="Get in touch"></picture></a> &nbsp; [bayu@guramo.com](mailto:bayu@guramo.com)
+## Languages
+
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/typescript/ededed"><img src="https://cdn.simpleicons.org/typescript/171717" height="28" alt="TypeScript"></picture>&nbsp;&nbsp;&nbsp;&nbsp;
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/javascript/ededed"><img src="https://cdn.simpleicons.org/javascript/171717" height="28" alt="JavaScript"></picture>&nbsp;&nbsp;&nbsp;&nbsp;
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/python/ededed"><img src="https://cdn.simpleicons.org/python/171717" height="28" alt="Python"></picture>&nbsp;&nbsp;&nbsp;&nbsp;
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/rust/ededed"><img src="https://cdn.simpleicons.org/rust/171717" height="28" alt="Rust"></picture>&nbsp;&nbsp;&nbsp;&nbsp;
+  <code>Blood</code>
+</p>
+
+## Stack
+
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/react/ededed"><img src="https://cdn.simpleicons.org/react/171717" height="28" alt="React"></picture>&nbsp;&nbsp;&nbsp;&nbsp;
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/vite/ededed"><img src="https://cdn.simpleicons.org/vite/171717" height="28" alt="Vite"></picture>&nbsp;&nbsp;&nbsp;&nbsp;
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/tailwindcss/ededed"><img src="https://cdn.simpleicons.org/tailwindcss/171717" height="28" alt="Tailwind CSS"></picture>&nbsp;&nbsp;&nbsp;&nbsp;
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/nodedotjs/ededed"><img src="https://cdn.simpleicons.org/nodedotjs/171717" height="28" alt="Node.js"></picture>&nbsp;&nbsp;&nbsp;&nbsp;
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/postgresql/ededed"><img src="https://cdn.simpleicons.org/postgresql/171717" height="28" alt="PostgreSQL"></picture>&nbsp;&nbsp;&nbsp;&nbsp;
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/tauri/ededed"><img src="https://cdn.simpleicons.org/tauri/171717" height="28" alt="Tauri"></picture>&nbsp;&nbsp;&nbsp;&nbsp;
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/n8n/ededed"><img src="https://cdn.simpleicons.org/n8n/171717" height="28" alt="n8n"></picture>&nbsp;&nbsp;&nbsp;&nbsp;
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/cloudflare/ededed"><img src="https://cdn.simpleicons.org/cloudflare/171717" height="28" alt="Cloudflare"></picture>&nbsp;&nbsp;&nbsp;&nbsp;
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/git/ededed"><img src="https://cdn.simpleicons.org/git/171717" height="28" alt="Git"></picture>
+</p>
+
+[bayu@guramo.com](mailto:bayu@guramo.com)
